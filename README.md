@@ -8,8 +8,8 @@ For one of those maps, I built the workflow from drawing a site boundary or uplo
 
 ## Selected projects
 
-- **[g3n-data](https://g3n-data.com/)** — Browser-based developer tools. Try the [locale number parser](https://g3n-data.com/tools/locale-number-parser/) with French or Indian grouping to see how it handles separators without losing decimal precision.
-- **[Sites](https://sites.hch-log.com/en/)** — A bilingual directory built with Astro and MDX. I kept the directory usable without JavaScript and added interactive Three.js covers with static fallbacks for reduced motion.
+- **[g3n-data](https://g3n-data.com/)** — I built [Unicode separator diagnostics](https://hungchihsueh.com/en/projects/locale-numbers) for a locale-aware number parser. Across 900 synthetic inputs in 12 locales, it pinpointed all 300 correctable spacing errors without suggesting a replacement for malformed groups.
+- **[Sites](https://sites.hch-log.com/en/)** — I rebuilt the category pages with native disclosure controls and static pagination. At 390 px wide, the collapsed page was 84.4% shorter in Chinese and 83.2% shorter in English. I [verified 20,554 live pages](https://hungchihsueh.com/en/projects/sites) against the build using Node.js and SHA-256.
 - **[hch-log](https://hch-log.com/en/)** — My engineering notebook in English and Traditional Chinese. I write about debugging web applications, databases and deployments.
 
 ## Merged open-source contributions
