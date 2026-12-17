@@ -6,6 +6,10 @@ For one of those maps, I built the workflow from drawing a site boundary or uplo
 
 [Portfolio](https://hungchihsueh.com/en) · [中文履歷與經歷](https://hungchihsueh.com/zh-TW) · [LinkedIn](https://www.linkedin.com/in/hungchihsueh)
 
+## [Run four engineering examples](https://github.com/hungchihsueh/engineering-examples)
+
+Try the [TypeScript number parser](https://github.com/hungchihsueh/engineering-examples/tree/main/numbers) and [Node.js release verifier](https://github.com/hungchihsueh/engineering-examples/tree/main/release) offline with `npm test`. The same repo includes a [Playwright font check](https://github.com/hungchihsueh/engineering-examples/tree/main/fonts) for my portfolio and a [PostGIS example](https://github.com/hungchihsueh/engineering-examples/tree/main/spatial) showing why overlapping bounding boxes can give a false positive.
+
 ## Selected projects
 
 - **[g3n-data](https://g3n-data.com/)** — I built [Unicode separator diagnostics](https://hungchihsueh.com/en/projects/locale-numbers) for a locale-aware number parser. Across 900 synthetic inputs in 12 locales, it pinpointed all 300 correctable spacing errors without suggesting a replacement for malformed groups.
