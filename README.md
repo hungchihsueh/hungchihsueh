@@ -10,10 +10,13 @@ For one of those maps, I built the workflow from drawing a site boundary or uplo
 
 Try the [TypeScript number parser](https://github.com/hungchihsueh/engineering-examples/tree/main/numbers) and [Node.js release verifier](https://github.com/hungchihsueh/engineering-examples/tree/main/release) offline with `npm test`. The same repo includes a [Playwright font check](https://github.com/hungchihsueh/engineering-examples/tree/main/fonts) for my portfolio and a [PostGIS example](https://github.com/hungchihsueh/engineering-examples/tree/main/spatial) showing why overlapping bounding boxes can give a false positive.
 
+[GitHub Actions](https://github.com/hungchihsueh/engineering-examples/actions/workflows/verify.yml) runs the offline tests, PostGIS checks and live Chromium checks in separate jobs.
+
 ## Selected projects
 
 - **[g3n-data](https://g3n-data.com/)** — I built [Unicode separator diagnostics](https://hungchihsueh.com/en/projects/locale-numbers) for a locale-aware number parser. Across 900 synthetic inputs in 12 locales, it pinpointed all 300 correctable spacing errors without suggesting a replacement for malformed groups.
-- **[Sites](https://sites.hch-log.com/en/)** — I rebuilt the category pages with native disclosure controls and static pagination. At 390 px wide, the collapsed page was 84.4% shorter in Chinese and 83.2% shorter in English. I [verified 20,554 live pages](https://hungchihsueh.com/en/projects/sites) against the build using Node.js and SHA-256.
+- **[Sites](https://sites.hch-log.com/en/)** — I rebuilt the category pages with native disclosure controls and static pagination. At 390 px wide, the collapsed page was 84.4% shorter in Chinese and 83.2% shorter in English. After 416 pages returned HTTP 503, I reduced the asset pack limit from 2 MiB to 384 KiB. All 416 recovered. I [verified 20,554 live pages](https://hungchihsueh.com/en/projects/sites) against the build using Node.js and SHA-256.
+- **[Portfolio](https://hungchihsueh.com/en/projects/portfolio)** — One missing glyph triggered a 390 KiB font request in 6 of 40 Playwright scenarios. I rebuilt the font subsets and added a build check. None of the 40 scenarios requested the full font on retest.
 - **[hch-log](https://hch-log.com/en/)** — My engineering notebook in English and Traditional Chinese. I write about debugging web applications, databases and deployments.
 
 ## Merged open-source contributions
