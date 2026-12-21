@@ -2,7 +2,7 @@
 
 I'm a frontend-first full-stack engineer in Taiwan with 4+ years of experience building web products. I work with React, Next.js and TypeScript on multilingual interfaces, from account recovery across multiple brands to interactive maps for environmental assessments.
 
-For one of those maps, I built the workflow from drawing a site boundary or uploading GeoJSON in React to checking for overlap with protected areas through a Hono API and PostgreSQL/PostGIS.
+At CoCoTree, I split the React frontend into shared modules for authentication, queries and risk analysis. I built the workflow from drawing a site boundary or uploading GeoJSON in React to checking for overlap with protected areas through a Hono API and PostgreSQL/PostGIS. In a Three.js terrain viewer, I reused three geometries and disposed of them on unmount.
 
 [Portfolio](https://hungchihsueh.com/en) · [中文履歷與經歷](https://hungchihsueh.com/zh-TW) · [LinkedIn](https://www.linkedin.com/in/hungchihsueh)
 
@@ -26,7 +26,7 @@ Try the [TypeScript number parser](https://github.com/hungchihsueh/engineering-e
 
 ## Engineering focus
 
-I work on server rendering, accessibility and frontend performance. On the backend, I use Node.js, Hono and PostgreSQL, with PostGIS for spatial queries. I've deployed applications on Azure, AWS Amplify, Vercel and Cloudflare.
+I’ve built admin tools with Vue 3 and Vuex. I use Chrome DevTools to inspect API requests and debug CSS. For accessibility, I added arrow key controls and ARIA values to the border radius sliders in g3n-data. On the backend, I use Node.js, Hono and PostgreSQL, with PostGIS for spatial queries. I've deployed applications on Azure, AWS Amplify, Vercel and Cloudflare.
 
 ## Selected writing
 
